@@ -1,0 +1,26 @@
+
+{
+  "name": "whatsapp-ai-clone",
+  "version": "1.0.0",
+  "description": "An automated WhatsApp bot using Gemini AI to clone user responses.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "gemini",
+    "ai",
+    "automation",
+    "whatsapp-web.js"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.4.2",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.7"
+  }
+}

@@ -1,0 +1,9 @@
+# Dependency directories
+node_modules/
+
+# Environment variables (CRITICAL: Protects your API Key)
+.env
+
+# WhatsApp session data (Protects your WhatsApp login state)
+.wwebjs_auth/
+.wwebjs_cache/
